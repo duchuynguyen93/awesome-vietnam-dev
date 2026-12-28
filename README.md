@@ -102,6 +102,7 @@ Một bộ sưu tập các tài nguyên, công cụ và tài liệu học tập 
 
 ### API & Testing
 
+- [9RouterX](https://github.com/yanstd888/9routerx) - Cổng LLM tự lưu trữ trong một binary Go duy nhất, định tuyến Claude Code/Codex/Cursor/Cline qua 416 mục nhà cung cấp với 248 model miễn phí và tự động chuyển đổi dự phòng
 - [Postman](https://www.postman.com/) - API testing tool
 - [Insomnia](https://insomnia.rest/) - REST & GraphQL client
 - [Thunder Client](https://www.thunderclient.com/) - VS Code extension cho API
